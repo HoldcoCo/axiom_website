@@ -14,7 +14,7 @@ export const PAGE_ROUTES = {
 export type Page = keyof typeof PAGE_ROUTES;
 
 export const PAGE_TITLES: Record<Page, string> = {
-  home: "Axiom ERP — Modern Business Platform",
+  home: "Home | Axiom ERP",
   solutions: "Solutions | Axiom ERP",
   services: "Services | Axiom ERP",
   sectors: "Business Sectors | Axiom ERP",
