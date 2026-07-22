@@ -39,7 +39,7 @@ export function Testimonials() {
             <h2 className="text-3xl font-light text-gray-900 dark:text-white mb-4">
               Join{" "}
               <span className="font-semibold italic text-[#0b4881] dark:text-[#3b82f6]">
-                12,000+ businesses
+                30+ businesses
               </span>
             </h2>
             <p className="text-lg text-gray-600 dark:text-gray-300">
