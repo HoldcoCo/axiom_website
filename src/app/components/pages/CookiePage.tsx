@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { PAGE_ROUTES } from "../../routes";
-import { LegalList, LegalPageLayout } from "../common/LegalPageLayout";
 import type { LegalSection } from "../common/LegalPageLayout";
+import { LegalList, LegalPageLayout } from "../common/LegalPageLayout";
 
 const LAST_UPDATED = "July 16, 2026";
 
@@ -19,8 +19,8 @@ export function CookiePage() {
           <p>
             This Cookie Policy explains how Axiom ERP (&quot;Axiom,&quot;
             &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) uses cookies and
-            similar technologies on axiomerp.com. It should be read together with
-            our Privacy Policy.
+            similar technologies on axiomerp.com. It should be read together
+            with our Privacy Policy.
           </p>
           <p>
             By continuing to use our website, you acknowledge this Policy. Where
@@ -106,8 +106,8 @@ export function CookiePage() {
       content: (
         <>
           <p>
-            Depending on configuration and your choices, cookies or local storage
-            items may include:
+            Depending on configuration and your choices, cookies or local
+            storage items may include:
           </p>
           <LegalList
             items={[
@@ -151,10 +151,10 @@ export function CookiePage() {
       content: (
         <p>
           Some cookies are set by third parties that provide services on our
-          behalf or through embedded content (for example, analytics providers or
-          map embeds on the Contact page). Those providers have their own privacy
-          and cookie policies. We do not control third-party cookies once they
-          are set on your device.
+          behalf or through embedded content (for example, analytics providers
+          or map embeds on the Contact page). Those providers have their own
+          privacy and cookie policies. We do not control third-party cookies
+          once they are set on your device.
         </p>
       ),
     },
@@ -173,9 +173,9 @@ export function CookiePage() {
             ]}
           />
           <p>
-            Blocking strictly necessary cookies may affect website functionality.
-            Declining analytics or marketing cookies will not prevent you from
-            browsing most of the site.
+            Blocking strictly necessary cookies may affect website
+            functionality. Declining analytics or marketing cookies will not
+            prevent you from browsing most of the site.
           </p>
         </>
       ),
@@ -197,13 +197,11 @@ export function CookiePage() {
       title: "10. Contact Us",
       content: (
         <>
-          <p>
-            For questions about our use of cookies or this Policy, contact:
-          </p>
+          <p>For questions about our use of cookies or this Policy, contact:</p>
           <LegalList
             items={[
               "Email: info@axiomerp.com",
-              "Phone: 01 422 884",
+              "Phone: 76 451 755",
               "Address: Sodeco Square, Block E, First Floor, Beirut, Lebanon",
             ]}
           />

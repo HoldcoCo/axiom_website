@@ -13,7 +13,7 @@ const CONTACT_DETAILS = [
   {
     icon: Phone,
     label: "Call Us",
-    value: "01 422 884",
+    value: "76 451 755",
     sub: "Mon–Fri, 9am–5pm",
   },
   {

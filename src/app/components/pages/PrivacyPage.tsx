@@ -1,5 +1,5 @@
-import { LegalList, LegalPageLayout } from "../common/LegalPageLayout";
 import type { LegalSection } from "../common/LegalPageLayout";
+import { LegalList, LegalPageLayout } from "../common/LegalPageLayout";
 
 const LAST_UPDATED = "July 16, 2026";
 
@@ -17,9 +17,9 @@ export function PrivacyPage() {
           <p>
             Axiom ERP (&quot;Axiom,&quot; &quot;we,&quot; &quot;us,&quot; or
             &quot;our&quot;) respects your privacy. This Privacy Policy explains
-            how we collect, use, store, and protect personal information when you
-            visit axiomerp.com, contact us, request a demo or trial, or use our
-            ERP and related digital services.
+            how we collect, use, store, and protect personal information when
+            you visit axiomerp.com, contact us, request a demo or trial, or use
+            our ERP and related digital services.
           </p>
           <p>
             By using our website or services, you acknowledge that you have read
@@ -36,13 +36,14 @@ export function PrivacyPage() {
         <>
           <p>
             Axiom ERP provides business software and related implementation,
-            support, and consulting services. Our principal place of business is:
+            support, and consulting services. Our principal place of business
+            is:
           </p>
           <LegalList
             items={[
               "Address: Sodeco Square, Block E, First Floor, Beirut, Lebanon",
               "Email: info@axiomerp.com",
-              "Phone: 01 422 884",
+              "Phone: 76 451 755",
             ]}
           />
         </>
@@ -81,9 +82,9 @@ export function PrivacyPage() {
           <p>
             When you use Axiom ERP as a customer, business data you or your
             authorized users enter into the platform (such as accounting,
-            inventory, HR, or CRM records) is processed on your behalf under your
-            service agreement. We do not use that customer content for marketing
-            without your instruction or consent.
+            inventory, HR, or CRM records) is processed on your behalf under
+            your service agreement. We do not use that customer content for
+            marketing without your instruction or consent.
           </p>
         </>
       ),
@@ -209,8 +210,8 @@ export function PrivacyPage() {
             >
               info@axiomerp.com
             </a>
-            . We may need to verify your identity before responding. You may also
-            lodge a complaint with a competent supervisory authority where
+            . We may need to verify your identity before responding. You may
+            also lodge a complaint with a competent supervisory authority where
             applicable.
           </p>
         </>
@@ -248,8 +249,9 @@ export function PrivacyPage() {
           We may update this Privacy Policy from time to time. The &quot;Last
           updated&quot; date at the top of this page reflects the latest
           revision. Material changes may be communicated via the website or by
-          email where appropriate. Continued use of our website or services after
-          changes become effective constitutes acceptance of the updated Policy.
+          email where appropriate. Continued use of our website or services
+          after changes become effective constitutes acceptance of the updated
+          Policy.
         </p>
       ),
     },
@@ -258,13 +260,11 @@ export function PrivacyPage() {
       title: "14. Contact Us",
       content: (
         <>
-          <p>
-            For privacy-related questions or requests, contact Axiom ERP:
-          </p>
+          <p>For privacy-related questions or requests, contact Axiom ERP:</p>
           <LegalList
             items={[
               "Email: info@axiomerp.com",
-              "Phone: 01 422 884",
+              "Phone: 76 451 755",
               "Address: Sodeco Square, Block E, First Floor, Beirut, Lebanon",
             ]}
           />

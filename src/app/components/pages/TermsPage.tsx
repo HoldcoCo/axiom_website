@@ -1,5 +1,5 @@
-import { LegalList, LegalPageLayout } from "../common/LegalPageLayout";
 import type { LegalSection } from "../common/LegalPageLayout";
+import { LegalList, LegalPageLayout } from "../common/LegalPageLayout";
 
 const LAST_UPDATED = "July 16, 2026";
 
@@ -21,10 +21,11 @@ export function TermsPage() {
             (collectively, the &quot;Services&quot;).
           </p>
           <p>
-            By accessing the website or using the Services, you agree to be bound
-            by these Terms and our Privacy Policy. If you are accepting on behalf
-            of a company, you represent that you have authority to bind that
-            entity. If you do not agree, do not use the website or Services.
+            By accessing the website or using the Services, you agree to be
+            bound by these Terms and our Privacy Policy. If you are accepting on
+            behalf of a company, you represent that you have authority to bind
+            that entity. If you do not agree, do not use the website or
+            Services.
           </p>
         </>
       ),
@@ -35,10 +36,10 @@ export function TermsPage() {
       content: (
         <LegalList
           items={[
-            "\"Axiom,\" \"we,\" \"us,\" or \"our\" means Axiom ERP and its authorized affiliates or service partners delivering the Services.",
-            "\"Customer,\" \"you,\" or \"your\" means the individual or organization using the website or contracting for Services.",
-            "\"Customer Data\" means data, content, and materials submitted to or processed through the Axiom ERP platform by you or your users.",
-            "\"Order\" means a signed proposal, quotation, statement of work, or online subscription confirming commercial terms.",
+            '"Axiom," "we," "us," or "our" means Axiom ERP and its authorized affiliates or service partners delivering the Services.',
+            '"Customer," "you," or "your" means the individual or organization using the website or contracting for Services.',
+            '"Customer Data" means data, content, and materials submitted to or processed through the Axiom ERP platform by you or your users.',
+            '"Order" means a signed proposal, quotation, statement of work, or online subscription confirming commercial terms.',
           ]}
         />
       ),
@@ -56,8 +57,8 @@ export function TermsPage() {
             support.
           </p>
           <p>
-            Features, modules, and service levels available to you are defined in
-            your Order or subscription plan. We may update, improve, or
+            Features, modules, and service levels available to you are defined
+            in your Order or subscription plan. We may update, improve, or
             discontinue non-material features, provided we do not materially
             reduce contracted core functionality without notice where required.
           </p>
@@ -114,14 +115,15 @@ export function TermsPage() {
           <p>
             You retain all rights to Customer Data. You grant Axiom a limited
             license to host, process, transmit, and display Customer Data solely
-            as needed to provide the Services and as otherwise instructed by you.
+            as needed to provide the Services and as otherwise instructed by
+            you.
           </p>
           <p>
             You represent that you have obtained all necessary rights and
             consents to submit Customer Data to the Services, and that your use
-            of Customer Data complies with applicable laws. Backup,
-            export, and retention responsibilities may be further detailed in
-            your Order or support agreement.
+            of Customer Data complies with applicable laws. Backup, export, and
+            retention responsibilities may be further detailed in your Order or
+            support agreement.
           </p>
         </>
       ),
@@ -133,8 +135,9 @@ export function TermsPage() {
         <>
           <p>
             Fees, billing cycles, taxes, and payment terms are set out in your
-            Order or pricing plan. Unless otherwise stated, fees are non-refundable
-            except as required by law or expressly agreed in writing.
+            Order or pricing plan. Unless otherwise stated, fees are
+            non-refundable except as required by law or expressly agreed in
+            writing.
           </p>
           <p>
             Late or failed payments may result in suspension or termination of
@@ -164,9 +167,9 @@ export function TermsPage() {
         <>
           <p>
             Axiom and its licensors own all rights, title, and interest in the
-            Services, software, documentation, branding, and related intellectual
-            property. These Terms do not transfer ownership of any Axiom IP to
-            you.
+            Services, software, documentation, branding, and related
+            intellectual property. These Terms do not transfer ownership of any
+            Axiom IP to you.
           </p>
           <p>
             Feedback you provide may be used by Axiom to improve the Services
@@ -198,8 +201,8 @@ export function TermsPage() {
           <p>
             We warrant that we will provide the Services in a professional and
             workmanlike manner consistent with industry standards. Except as
-            expressly stated in an Order or these Terms, the Services and website
-            are provided &quot;as is&quot; and &quot;as available.&quot;
+            expressly stated in an Order or these Terms, the Services and
+            website are provided &quot;as is&quot; and &quot;as available.&quot;
           </p>
           <p>
             To the maximum extent permitted by law, Axiom disclaims all implied
@@ -251,16 +254,16 @@ export function TermsPage() {
       content: (
         <>
           <p>
-            We may suspend or terminate access if you breach these Terms, fail to
-            pay fees, create a security risk, or if required by law. Either party
-            may terminate a paid subscription according to the notice and term
-            provisions in the applicable Order.
+            We may suspend or terminate access if you breach these Terms, fail
+            to pay fees, create a security risk, or if required by law. Either
+            party may terminate a paid subscription according to the notice and
+            term provisions in the applicable Order.
           </p>
           <p>
-            Upon termination, your right to use the Services ends. We may provide
-            a reasonable window to export Customer Data where contractually
-            agreed; afterward, we may delete Customer Data in accordance with our
-            retention practices and Privacy Policy.
+            Upon termination, your right to use the Services ends. We may
+            provide a reasonable window to export Customer Data where
+            contractually agreed; afterward, we may delete Customer Data in
+            accordance with our retention practices and Privacy Policy.
           </p>
         </>
       ),
@@ -271,9 +274,9 @@ export function TermsPage() {
       content: (
         <p>
           These Terms are governed by the laws of the Republic of Lebanon,
-          without regard to conflict-of-law principles. Courts located in Beirut,
-          Lebanon shall have exclusive jurisdiction over disputes arising from
-          these Terms, unless a signed Order specifies otherwise.
+          without regard to conflict-of-law principles. Courts located in
+          Beirut, Lebanon shall have exclusive jurisdiction over disputes
+          arising from these Terms, unless a signed Order specifies otherwise.
         </p>
       ),
     },
@@ -301,7 +304,7 @@ export function TermsPage() {
           <LegalList
             items={[
               "Email: info@axiomerp.com",
-              "Phone: 01 422 884",
+              "Phone: 76 451 755",
               "Address: Sodeco Square, Block E, First Floor, Beirut, Lebanon",
             ]}
           />
