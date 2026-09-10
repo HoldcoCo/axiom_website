@@ -8,6 +8,9 @@ import { PageTitle } from "./components/PageTitle";
 import { ScrollToTop } from "./components/ScrollToTop";
 import { HomePage } from "./components/pages/HomePage";
 import { SolutionsPage } from "./components/pages/SolutionsPage";
+import { ExpressPage } from "./components/pages/ExpressPage";
+import { SBEPage } from "./components/pages/SBEPage";
+import { EnterprisePage } from "./components/pages/EnterprisePage";
 import { ServicesPage } from "./components/pages/ServicesPage";
 import { SectorsPage } from "./components/pages/SectorsPage";
 import { PricingPage } from "./components/pages/PricingPage";
@@ -59,6 +62,9 @@ export default function App() {
                 <Routes>
                   <Route path={PAGE_ROUTES.home} element={<HomePage />} />
                   <Route path={PAGE_ROUTES.solutions} element={<SolutionsPage />} />
+                  <Route path={PAGE_ROUTES.solutionsExpress} element={<ExpressPage />} />
+                  <Route path={PAGE_ROUTES.solutionsSbe} element={<SBEPage />} />
+                  <Route path={PAGE_ROUTES.solutionsEnterprise} element={<EnterprisePage />} />
                   <Route path={PAGE_ROUTES.services} element={<ServicesPage />} />
                   <Route path={PAGE_ROUTES.sectors} element={<SectorsPage />} />
                   <Route path={PAGE_ROUTES.pricing} element={<PricingPage />} />

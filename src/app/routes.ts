@@ -9,6 +9,9 @@ export const PAGE_ROUTES = {
   privacy: "/privacy",
   terms: "/terms",
   cookies: "/cookies",
+  solutionsExpress: "/solutions/express",
+  solutionsSbe: "/solutions/sbe",
+  solutionsEnterprise: "/solutions/enterprise",
 } as const;
 
 export type Page = keyof typeof PAGE_ROUTES;
@@ -24,6 +27,9 @@ export const PAGE_TITLES: Record<Page, string> = {
   privacy: "Privacy Policy | Axiom ERP",
   terms: "Terms of Service | Axiom ERP",
   cookies: "Cookie Policy | Axiom ERP",
+  solutionsExpress: "Axiom Express | Axiom ERP",
+  solutionsSbe: "Axiom SBE | Axiom ERP",
+  solutionsEnterprise: "Axiom Enterprise | Axiom ERP",
 };
 
 /** Map a page key to its URL path. */
@@ -39,6 +45,9 @@ export function pathToPage(pathname: string): Page {
       : pathname;
 
   const entries = Object.entries(PAGE_ROUTES) as Array<[Page, string]>;
+  // Prefer longer paths first so /solutions/express wins over /solutions.
+  entries.sort((a, b) => b[1].length - a[1].length);
+
   for (const [page, route] of entries) {
     if (route === normalized) {
       return page;

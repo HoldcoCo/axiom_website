@@ -236,39 +236,77 @@ export function SolutionsPage() {
 
   return (
     <div className="bg-white dark:bg-[#0a1628]">
-      {/* ── Hero ── */}
-      {/* <section className="relative bg-[#0f1c2e] dark:bg-[#060f1e] overflow-hidden py-24 lg:py-32">
-        <div
-          className="absolute right-0 top-1/2 -translate-y-1/2 leading-none select-none pointer-events-none font-black text-white/[0.03]"
-          style={{ fontSize: 'clamp(7rem, 20vw, 20rem)' }}
-          aria-hidden
-        >
-          MODULES
-        </div>
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <div className="flex items-center gap-3 mb-8">
-              <div className="h-px w-12 bg-blue-400" />
-              <span className="text-xs font-bold tracking-widest text-blue-300 uppercase">Platform Modules</span>
-            </div>
-            <h1 className="font-display text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.05] mb-6">
-              Every tool your<br />
-              <em className="not-italic text-blue-400">business needs.</em>
-            </h1>
-            <p className="text-xl text-blue-200/80 leading-relaxed max-w-2xl mb-10">
-              20+ fully integrated modules. Start with what you need today and expand as your business grows no switching costs, no data silos.
-            </p>
-            <div className="flex flex-wrap gap-3">
-              <button onClick={() => navigate('contact')} className="px-7 py-3.5 bg-red-600 hover:bg-red-700 text-white font-bold rounded-xl transition-all font-display">
-                Start Free Trial
+      {/* ── Plan selector ── */}
+      <section className="py-12 bg-gray-50 dark:bg-[#0d1e36] border-b border-border">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p className="text-center text-sm font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-widest mb-6">
+            Choose your plan
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            {[
+              {
+                page: "solutionsExpress" as const,
+                name: "Axiom Express",
+                tag: "Entry Level",
+                desc: "Finance & Accounting + Basic CRM for up to 2 users.",
+                accent: "#0b4881",
+                bg: "bg-blue-50 dark:bg-blue-950/30",
+                border: "border-blue-200 dark:border-blue-800/50",
+                tagColor:
+                  "bg-blue-100 dark:bg-blue-900/40 text-[#0b4881] dark:text-blue-300",
+              },
+              {
+                page: "solutionsSbe" as const,
+                name: "Axiom SBE",
+                tag: "Small Business",
+                desc: "Accounting, Stock, Sales & Purchase — the core four.",
+                accent: "#0d9488",
+                bg: "bg-teal-50 dark:bg-teal-950/30",
+                border: "border-teal-200 dark:border-teal-800/50",
+                tagColor:
+                  "bg-teal-100 dark:bg-teal-900/40 text-teal-700 dark:text-teal-300",
+              },
+              {
+                page: "solutionsEnterprise" as const,
+                name: "Axiom Enterprise",
+                tag: "Full Suite",
+                desc: "24+ modules, unlimited users, advanced automation.",
+                accent: "#7c3aed",
+                bg: "bg-violet-50 dark:bg-violet-950/30",
+                border: "border-violet-200 dark:border-violet-800/50",
+                tagColor:
+                  "bg-violet-100 dark:bg-violet-900/40 text-violet-700 dark:text-violet-300",
+              },
+            ].map((plan) => (
+              <button
+                key={plan.page}
+                type="button"
+                onClick={() => navigate(plan.page)}
+                className={`group text-left rounded-2xl border-2 p-6 ${plan.bg} ${plan.border} hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200`}
+              >
+                <span
+                  className={`inline-block text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded-full mb-4 ${plan.tagColor}`}
+                >
+                  {plan.tag}
+                </span>
+                <div className="flex items-center justify-between mb-2">
+                  <h3 className="font-display font-bold text-[#0f1c2e] dark:text-white text-lg">
+                    {plan.name}
+                  </h3>
+                  <ArrowRight
+                    className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-all -translate-x-1 group-hover:translate-x-0"
+                    style={{ color: plan.accent }}
+                    aria-hidden="true"
+                  />
+                </div>
+                <p className="text-sm text-gray-500 dark:text-gray-400 leading-relaxed">
+                  {plan.desc}
+                </p>
               </button>
-              <button onClick={() => navigate('contact')} className="px-7 py-3.5 border-2 border-white/30 hover:border-white text-white font-bold rounded-xl hover:bg-white/10 transition-all font-display">
-                Book a Demo
-              </button>
-            </div>
+            ))}
           </div>
         </div>
-      </section> */}
+      </section>
 
       {/* ── Modules Grid ── */}
       <section className="py-16 lg:py-20">
