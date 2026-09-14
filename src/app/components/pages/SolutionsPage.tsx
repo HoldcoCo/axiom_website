@@ -4,6 +4,7 @@ import { ArrowRight, X, Check } from 'lucide-react';
 import { useNavigation } from '../../contexts/NavigationContext';
 import { MODULES, type Module } from '../../data/modules';
 import { CTASection } from '../common/CTASection';
+import { PageHead } from '../common/PageHead';
 import Accounting from '../../../imports/Accounting';
 import HumanResources from '../../../imports/HumanResources';
 import Crm from '../../../imports/Crm';
@@ -236,6 +237,7 @@ export function SolutionsPage() {
 
   return (
     <div className="bg-white dark:bg-[#0a1628]">
+      <PageHead page="solutions" />
       {/* ── Plan selector ── */}
       <section className="py-12 bg-gray-50 dark:bg-[#0d1e36] border-b border-border">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

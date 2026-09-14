@@ -124,5 +124,10 @@ export default defineConfig(({ mode }) => {
 
   // File types to support raw imports. Never add .css, .tsx, or .ts files to this.
   assetsInclude: ['**/*.svg', '**/*.csv'],
+
+  // Nested HTML so /solutions ships dist/solutions/index.html (crawler-friendly).
+  ssgOptions: {
+    dirStyle: "nested",
+  },
   }
 })

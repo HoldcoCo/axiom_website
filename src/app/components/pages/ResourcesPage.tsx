@@ -7,6 +7,7 @@ import {
 } from 'lucide-react';
 import { useNavigation } from '../../contexts/NavigationContext';
 import { CTASection } from '../common/CTASection';
+import { PageHead } from '../common/PageHead';
 
 const DELIVERABLES = [
   { icon: BarChart2, label: 'ERP Implementation', desc: 'Full-cycle deployment of integrated modules tailored to your processes.', color: 'bg-blue-50 dark:bg-blue-900/20', iconColor: 'text-[#0b4881] dark:text-blue-400' },
@@ -48,6 +49,7 @@ export function ResourcesPage() {
 
   return (
     <div className="bg-white dark:bg-[#0a1628]">
+      <PageHead page="resources" />
 
       {/* ── Split Hero ── */}
       <section className="min-h-[85vh] grid lg:grid-cols-2">

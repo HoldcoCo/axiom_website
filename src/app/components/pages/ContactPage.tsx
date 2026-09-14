@@ -2,6 +2,7 @@ import { CheckCircle2, Clock, Mail, MapPin, Phone, Send } from "lucide-react";
 import { useState } from "react";
 import { useNavigation } from "../../contexts/NavigationContext";
 import { submitContactForm } from "../../lib/contactForm";
+import { PageHead } from "../common/PageHead";
 
 const CONTACT_DETAILS = [
   {
@@ -87,6 +88,7 @@ export function ContactPage() {
 
   return (
     <div>
+      <PageHead page="contact" />
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#eff6ff] to-white dark:from-[#0a1628] dark:to-[#0d1e36] py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">

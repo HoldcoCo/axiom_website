@@ -1,5 +1,6 @@
 import type { LegalSection } from "../common/LegalPageLayout";
 import { LegalList, LegalPageLayout } from "../common/LegalPageLayout";
+import { PageHead } from "../common/PageHead";
 
 const LAST_UPDATED = "July 16, 2026";
 
@@ -314,12 +315,15 @@ export function TermsPage() {
   ];
 
   return (
-    <LegalPageLayout
-      eyebrow="Legal"
-      title="Terms of Service"
-      description="The rules and conditions that govern your use of Axiom ERP and our website."
-      lastUpdated={LAST_UPDATED}
-      sections={sections}
-    />
+    <>
+      <PageHead page="terms" />
+      <LegalPageLayout
+        eyebrow="Legal"
+        title="Terms of Service"
+        description="The rules and conditions that govern your use of Axiom ERP and our website."
+        lastUpdated={LAST_UPDATED}
+        sections={sections}
+      />
+    </>
   );
 }

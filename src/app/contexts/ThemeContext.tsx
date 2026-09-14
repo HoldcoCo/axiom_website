@@ -13,21 +13,27 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState<Theme>('light');
 
   useEffect(() => {
-    // Check if user has a saved preference
-    const savedTheme = localStorage.getItem('theme') as Theme | null;
+    // Browser-only: restore saved theme preference after mount
+    if (typeof localStorage === "undefined") {
+      return;
+    }
+    const savedTheme = localStorage.getItem("theme") as Theme | null;
     if (savedTheme) {
       setTheme(savedTheme);
     }
   }, []);
 
   useEffect(() => {
-    // Update document class and save to localStorage
-    if (theme === 'dark') {
-      document.documentElement.classList.add('dark');
-    } else {
-      document.documentElement.classList.remove('dark');
+    // Browser-only: update document class and persist preference after mount
+    if (typeof document === "undefined" || typeof localStorage === "undefined") {
+      return;
     }
-    localStorage.setItem('theme', theme);
+    if (theme === "dark") {
+      document.documentElement.classList.add("dark");
+    } else {
+      document.documentElement.classList.remove("dark");
+    }
+    localStorage.setItem("theme", theme);
   }, [theme]);
 
   const toggleTheme = () => {

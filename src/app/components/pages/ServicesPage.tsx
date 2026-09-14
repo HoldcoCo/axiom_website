@@ -1,6 +1,7 @@
 import { Code2, Lightbulb, GraduationCap, Headphones, ClipboardList, CheckCircle2, ArrowRight, MoveRight } from 'lucide-react';
 import { useNavigation } from '../../contexts/NavigationContext';
 import { CTASection } from '../common/CTASection';
+import { PageHead } from '../common/PageHead';
 
 const SERVICES = [
   {
@@ -95,6 +96,7 @@ export function ServicesPage() {
 
   return (
     <div className="bg-white dark:bg-[#0a1628]">
+      <PageHead page="services" />
       {/* ── Hero ── */}
       <section className="relative bg-[#0b4881] dark:bg-[#060f1e] overflow-hidden py-24 lg:py-32">
         {/* Decorative oversized word */}

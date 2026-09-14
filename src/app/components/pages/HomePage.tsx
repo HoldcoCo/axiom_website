@@ -25,7 +25,10 @@ import Website from "../../../imports/Website";
 import WorkflowAndAutomation from "../../../imports/WorkflowAndAutomation";
 import { useNavigation } from "../../contexts/NavigationContext";
 import { MODULES } from "../../data/modules";
+import { PAGE_DESCRIPTIONS, SITE_ORIGIN } from "../../routes";
 import { CTASection } from "../common/CTASection";
+import { JsonLd } from "../common/JsonLd";
+import { PageHead } from "../common/PageHead";
 import { ImageWithFallback } from "../figma/ImageWithFallback";
 
 const SECTORS = [
@@ -327,11 +330,24 @@ function CheckIcon({ blue }: { blue?: boolean }) {
   );
 }
 
+/** Homepage SoftwareApplication schema; module names from the on-page catalog. */
+const softwareApplicationJsonLd: Record<string, unknown> = {
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  name: "Axiom ERP",
+  applicationCategory: "BusinessApplication",
+  url: `${SITE_ORIGIN}/`,
+  description: PAGE_DESCRIPTIONS.home,
+  featureList: MODULES.map((module) => module.label),
+};
+
 export function HomePage() {
   const { navigate } = useNavigation();
 
   return (
     <div>
+      <PageHead page="home" />
+      <JsonLd data={softwareApplicationJsonLd} />
       {/* ── Hero ── */}
       <section className="bg-gradient-to-br from-[#eff6ff] via-white to-[#f8fafc] dark:from-[#0a1628] dark:via-[#0d1e36] dark:to-[#0a1628] py-20 lg:py-28">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

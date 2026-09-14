@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { PAGE_ROUTES } from "../../routes";
 import type { LegalSection } from "../common/LegalPageLayout";
 import { LegalList, LegalPageLayout } from "../common/LegalPageLayout";
+import { PageHead } from "../common/PageHead";
 
 const LAST_UPDATED = "July 16, 2026";
 
@@ -228,12 +229,15 @@ export function CookiePage() {
   ];
 
   return (
-    <LegalPageLayout
-      eyebrow="Legal"
-      title="Cookie Policy"
-      description="How Axiom ERP uses cookies and similar technologies on this website."
-      lastUpdated={LAST_UPDATED}
-      sections={sections}
-    />
+    <>
+      <PageHead page="cookies" />
+      <LegalPageLayout
+        eyebrow="Legal"
+        title="Cookie Policy"
+        description="How Axiom ERP uses cookies and similar technologies on this website."
+        lastUpdated={LAST_UPDATED}
+        sections={sections}
+      />
+    </>
   );
 }

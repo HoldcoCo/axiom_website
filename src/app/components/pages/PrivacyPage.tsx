@@ -1,5 +1,6 @@
 import type { LegalSection } from "../common/LegalPageLayout";
 import { LegalList, LegalPageLayout } from "../common/LegalPageLayout";
+import { PageHead } from "../common/PageHead";
 
 const LAST_UPDATED = "July 16, 2026";
 
@@ -274,12 +275,15 @@ export function PrivacyPage() {
   ];
 
   return (
-    <LegalPageLayout
-      eyebrow="Legal"
-      title="Privacy Policy"
-      description="How Axiom ERP collects, uses, and protects your personal information."
-      lastUpdated={LAST_UPDATED}
-      sections={sections}
-    />
+    <>
+      <PageHead page="privacy" />
+      <LegalPageLayout
+        eyebrow="Legal"
+        title="Privacy Policy"
+        description="How Axiom ERP collects, uses, and protects your personal information."
+        lastUpdated={LAST_UPDATED}
+        sections={sections}
+      />
+    </>
   );
 }

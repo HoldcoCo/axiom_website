@@ -1,0 +1,21 @@
+# Axiom ERP
+
+Axiom ERP is a next-generation business platform that unifies finance, HR, sales, manufacturing, inventory, and more in one secure, scalable system. It serves growing businesses and enterprises across trading, retail, manufacturing, and services sectors in the Middle East and beyond.
+
+The platform offers modular ERP plans — Express for small teams, SBE for growing businesses, and Enterprise for organisations needing the full suite of 24+ integrated modules.
+
+## Main pages
+
+- [Home](https://axiomerp.co/): Overview of the unified ERP platform, modules, and value proposition.
+- [Solutions](https://axiomerp.co/solutions): Compare Express, SBE, and Enterprise plans and explore all modules.
+- [Axiom Express](https://axiomerp.co/solutions/express): Entry-level ERP with finance, accounting, and basic CRM for up to 2 users.
+- [Axiom SBE](https://axiomerp.co/solutions/sbe): Small business edition with Accounting, Stock, Sales, and Purchase modules.
+- [Axiom Enterprise](https://axiomerp.co/solutions/enterprise): Full platform with unlimited users and all 24+ modules.
+- [Services](https://axiomerp.co/services): Strategy, implementation, training, and ongoing support for digital transformation.
+- [Business Sectors](https://axiomerp.co/sectors): Industry-specific workflows for trading, retail, manufacturing, and services.
+- [Pricing](https://axiomerp.co/pricing): Transparent pricing plans with a 30-day free trial on any plan.
+- [Resources](https://axiomerp.co/resources): About Axiom, implementation methodology, and company background.
+- [Contact](https://axiomerp.co/contact): Get in touch to book a demo, start a trial, or ask a question.
+- [Privacy Policy](https://axiomerp.co/privacy): How Axiom ERP collects, uses, and protects personal information.
+- [Terms of Service](https://axiomerp.co/terms): Rules and conditions for using Axiom ERP and this website.
+- [Cookie Policy](https://axiomerp.co/cookies): How cookies and similar technologies are used on axiomerp.co.

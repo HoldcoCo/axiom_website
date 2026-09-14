@@ -2,6 +2,7 @@ import { CheckCircle2, X, Square, ArrowRight } from 'lucide-react';
 import { useState } from 'react';
 import { useNavigation } from '../../contexts/NavigationContext';
 import { CTASection } from '../common/CTASection';
+import { PageHead } from '../common/PageHead';
 
 const TIERS = [
   {
@@ -100,6 +101,7 @@ export function PricingPage() {
 
   return (
     <div>
+      <PageHead page="pricing" />
       {/* Hero */}
       <section className="bg-gradient-to-br from-[#eff6ff] to-white dark:from-[#0a1628] dark:to-[#0d1e36] py-16 lg:py-20">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">

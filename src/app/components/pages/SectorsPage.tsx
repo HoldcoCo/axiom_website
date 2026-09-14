@@ -5,6 +5,7 @@ import {
 import { motion } from 'motion/react';
 import { useNavigation } from '../../contexts/NavigationContext';
 import { CTASection } from '../common/CTASection';
+import { PageHead } from '../common/PageHead';
 
 const SECTOR_CATEGORIES = [
   {
@@ -78,6 +79,7 @@ export function SectorsPage() {
 
   return (
     <div className="bg-white dark:bg-[#0a1628]">
+      <PageHead page="sectors" />
 
       {/* ── Hero ── */}
       <section className="relative bg-[#0f1c2e] dark:bg-[#060f1e] overflow-hidden">

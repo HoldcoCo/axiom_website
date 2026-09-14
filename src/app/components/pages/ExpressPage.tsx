@@ -2,6 +2,7 @@ import { ArrowRight, CheckCircle2, Users } from "lucide-react";
 import expressDashboard from "../../../imports/screencapture-axiom-axiomerp-co-app-axiom-accounting-2026-07-22-13_33_08.png";
 import { useNavigation } from "../../contexts/NavigationContext";
 import { CTASection } from "../common/CTASection";
+import { PageHead } from "../common/PageHead";
 
 /**
  * Included features listed on the Express product page.
@@ -23,6 +24,7 @@ export function ExpressPage() {
 
   return (
     <div className="bg-white dark:bg-[#0a1628]">
+      <PageHead page="solutionsExpress" />
       <section className="relative bg-[#0f1c2e] dark:bg-[#060f1e] overflow-hidden">
         <div className="absolute inset-0">
           <img
