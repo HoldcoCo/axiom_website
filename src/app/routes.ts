@@ -73,8 +73,8 @@ export function pageToPath(page: Page): string {
   return PAGE_ROUTES[page];
 }
 
-/** Resolve the active page from the current pathname. */
-export function pathToPage(pathname: string): Page {
+/** Resolve the active page from the current pathname, or null when unmatched. */
+export function pathToPage(pathname: string): Page | null {
   const normalized =
     pathname.length > 1 && pathname.endsWith("/")
       ? pathname.slice(0, -1)
@@ -90,5 +90,5 @@ export function pathToPage(pathname: string): Page {
     }
   }
 
-  return "home";
+  return null;
 }

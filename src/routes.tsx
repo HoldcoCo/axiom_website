@@ -13,6 +13,7 @@ import { ContactPage } from "./app/components/pages/ContactPage";
 import { PrivacyPage } from "./app/components/pages/PrivacyPage";
 import { TermsPage } from "./app/components/pages/TermsPage";
 import { CookiePage } from "./app/components/pages/CookiePage";
+import { NotFoundPage } from "./app/components/pages/NotFoundPage";
 import { PAGE_ROUTES } from "./app/routes";
 
 /**
@@ -89,6 +90,16 @@ export const routes: RouteRecord[] = [
         path: PAGE_ROUTES.cookies.replace(/^\//, ""),
         Component: CookiePage,
         entry: "src/app/components/pages/CookiePage.tsx",
+      },
+      {
+        path: "404",
+        Component: NotFoundPage,
+        entry: "src/app/components/pages/NotFoundPage.tsx",
+      },
+      {
+        path: "*",
+        Component: NotFoundPage,
+        entry: "src/app/components/pages/NotFoundPage.tsx",
       },
     ],
   },

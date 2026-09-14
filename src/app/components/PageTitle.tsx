@@ -8,7 +8,9 @@ export function PageTitle() {
 
   useEffect(() => {
     const page = pathToPage(pathname);
-    document.title = PAGE_TITLES[page];
+    if (page) {
+      document.title = PAGE_TITLES[page];
+    }
   }, [pathname]);
 
   return null;

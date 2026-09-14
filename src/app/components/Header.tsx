@@ -77,7 +77,8 @@ export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [solutionsOpen, setSolutionsOpen] = useState(false);
 
-  const isSolutionsActive = SOLUTIONS_ACTIVE_PAGES.includes(currentPage);
+  const isSolutionsActive =
+    currentPage !== null && SOLUTIONS_ACTIVE_PAGES.includes(currentPage);
 
   /**
    * Navigate to a page and close open menus.
