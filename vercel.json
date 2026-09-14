@@ -5,7 +5,7 @@
   "rewrites": [
     {
       "source": "/((?!api/|assets/|favicon\\.png).*)",
-      "destination": "/404/index.html"
+      "destination": "/index.html"
     }
   ]
 }
