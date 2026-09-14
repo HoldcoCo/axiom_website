@@ -37,7 +37,7 @@ export function NotFoundPage() {
           </h1>
           <p className="mx-auto mb-10 max-w-xl text-lg text-gray-600 dark:text-gray-300">
             The link may be broken, or the page may have been moved. Head back
-            home or get in touch — we&apos;ll help you find what you need.
+            home or get in touch, we&apos;ll help you find what you need.
           </p>
 
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
