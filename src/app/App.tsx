@@ -4,6 +4,7 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import { NavigationProvider } from "./contexts/NavigationContext";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
+import { PageTitle } from "./components/PageTitle";
 import { ScrollToTop } from "./components/ScrollToTop";
 import { JsonLd } from "./components/common/JsonLd";
 import { SITE_ORIGIN } from "./routes";
@@ -68,6 +69,7 @@ export default function App() {
       <JsonLd data={organizationJsonLd} />
       <ThemeProvider>
         <NavigationProvider>
+          <PageTitle />
           <ScrollToTop />
           <div className="min-h-screen bg-background text-foreground transition-colors duration-300">
             <Header />
