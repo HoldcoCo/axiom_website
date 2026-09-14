@@ -335,8 +335,10 @@ const softwareApplicationJsonLd: Record<string, unknown> = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   name: "Axiom ERP",
-  applicationCategory: "BusinessApplication",
   url: `${SITE_ORIGIN}/`,
+  applicationCategory: "BusinessApplication",
+  // Web ERP accessed via browser — no native OS binary is distributed.
+  operatingSystem: "Web",
   description: PAGE_DESCRIPTIONS.home,
   featureList: MODULES.map((module) => module.label),
 };

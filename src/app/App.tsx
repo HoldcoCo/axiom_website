@@ -44,14 +44,16 @@ const organizationJsonLd: Record<string, unknown> = {
   "@type": "Organization",
   name: "Axiom ERP",
   url: `${SITE_ORIGIN}/`,
-  logo: `${SITE_ORIGIN}/favicon.svg`,
+  // TODO: supply public/logo.png (brand mark used in Organization schema).
+  logo: `${SITE_ORIGIN}/logo.png`,
+  image: `${SITE_ORIGIN}/logo.png`,
   description:
     "Empowering businesses with secure, scalable, and unified digital solutions. One platform for total operational control.",
   email: "info@axiomerp.com",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Beirut",
-    addressCountry: "Lebanon",
+    addressCountry: "LB",
     streetAddress: "Sodeco square block E first floor",
   },
 };
