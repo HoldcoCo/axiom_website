@@ -30,6 +30,7 @@ import { CTASection } from "../common/CTASection";
 import { JsonLd } from "../common/JsonLd";
 import { PageHead } from "../common/PageHead";
 import { ImageWithFallback } from "../figma/ImageWithFallback";
+import { YouTubeCarousel } from "../YouTubeCarousel";
 
 const SECTORS = [
   {
@@ -828,6 +829,9 @@ export function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* ── YouTube videos ── */}
+      <YouTubeCarousel />
 
       {/* ── Integrations (from IntegrationSection.tsx) ── */}
 

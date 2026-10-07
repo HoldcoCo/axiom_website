@@ -4,6 +4,7 @@ import type { IncomingMessage, ServerResponse } from 'http'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 import { handleContactRequest } from './server/erpnextContact'
+import { fetchYouTubeVideos } from './server/youtubeFeed'
 
 /** Apply server-only env vars from .env into process.env for the dev API route. */
 function applyServerEnv(env: Record<string, string>): void {
@@ -102,6 +103,33 @@ function contactApiDevPlugin(): Plugin {
   }
 }
 
+/** Local dev middleware that mirrors the Vercel /api/youtube serverless route. */
+function youtubeApiDevPlugin(): Plugin {
+  return {
+    name: 'youtube-api-dev',
+    configureServer(server) {
+      server.middlewares.use(async (req, res, next) => {
+        if (req.url !== '/api/youtube') {
+          next()
+          return
+        }
+
+        const response = res as ServerResponse
+        response.setHeader('Content-Type', 'application/json')
+
+        try {
+          const videos = await fetchYouTubeVideos()
+          response.statusCode = 200
+          response.end(JSON.stringify({ videos }))
+        } catch {
+          response.statusCode = 502
+          response.end(JSON.stringify({ videos: [], error: 'Unable to load videos' }))
+        }
+      })
+    },
+  }
+}
+
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), '')
   applyServerEnv(env)
@@ -110,6 +138,7 @@ export default defineConfig(({ mode }) => {
   plugins: [
     figmaAssetResolver(),
     contactApiDevPlugin(),
+    youtubeApiDevPlugin(),
     // The React and Tailwind plugins are both required for Make, even if
     // Tailwind is not being actively used – do not remove them
     react(),
