@@ -304,7 +304,7 @@ export function TermsPage() {
           <p>Questions about these Terms may be sent to:</p>
           <LegalList
             items={[
-              "Email: info@axiomerp.com",
+              "Email: info@axiomerp.co",
               "Phone: 76 451 755",
               "Address: Sodeco Square, Block E, First Floor, Beirut, Lebanon",
             ]}

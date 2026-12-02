@@ -8,7 +8,7 @@ const CONTACT_DETAILS = [
   {
     icon: Mail,
     label: "Email Us",
-    value: "info@axiomerp.com",
+    value: "info@axiomerp.co",
     sub: "We reply within 4 business hours",
   },
   {

@@ -224,7 +224,9 @@ function extractLeadNameFromDuplicateEmailError(
 
 function isDuplicateEmailError(responseBody: ErpNextApiResponse): boolean {
   const texts = collectErrorTexts(responseBody);
-  return texts.some((text) => text.toLowerCase().includes("email address must be unique"));
+  return texts.some((text) =>
+    text.toLowerCase().includes("email address must be unique"),
+  );
 }
 
 function parseErpNextError(responseBody: ErpNextApiResponse): string {
@@ -251,15 +253,21 @@ function parseErpNextError(responseBody: ErpNextApiResponse): string {
     }
   }
 
-  if (typeof responseBody.message === "string" && responseBody.message.length > 0) {
+  if (
+    typeof responseBody.message === "string" &&
+    responseBody.message.length > 0
+  ) {
     return responseBody.message.replace(/<[^>]+>/g, "").trim();
   }
 
-  if (typeof responseBody.exception === "string" && responseBody.exception.length > 0) {
+  if (
+    typeof responseBody.exception === "string" &&
+    responseBody.exception.length > 0
+  ) {
     return responseBody.exception;
   }
 
-  return "ERPNext rejected the request. Please try again or email info@axiomerp.com.";
+  return "ERPNext rejected the request. Please try again or email info@axiomerp.co.";
 }
 
 async function erpNextFetch(
@@ -304,7 +312,9 @@ async function findLeadByEmail(
   config: ErpNextConfig,
   email: string,
 ): Promise<string | null> {
-  const filters = encodeURIComponent(JSON.stringify([["email_id", "=", email]]));
+  const filters = encodeURIComponent(
+    JSON.stringify([["email_id", "=", email]]),
+  );
   const fields = encodeURIComponent(JSON.stringify(["name"]));
   const response = await erpNextFetch(
     config,
@@ -323,7 +333,9 @@ async function findLeadByEmail(
 }
 
 /** Resolve the ERPNext company used when creating Opportunities. */
-async function resolveCompanyName(config: ErpNextConfig): Promise<string | null> {
+async function resolveCompanyName(
+  config: ErpNextConfig,
+): Promise<string | null> {
   if (config.company.length > 0) {
     return config.company;
   }

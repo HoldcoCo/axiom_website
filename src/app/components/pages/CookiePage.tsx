@@ -201,7 +201,7 @@ export function CookiePage() {
           <p>For questions about our use of cookies or this Policy, contact:</p>
           <LegalList
             items={[
-              "Email: info@axiomerp.com",
+              "Email: info@axiomerp.co",
               "Phone: 76 451 755",
               "Address: Sodeco Square, Block E, First Floor, Beirut, Lebanon",
             ]}

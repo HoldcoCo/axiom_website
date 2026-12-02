@@ -43,7 +43,7 @@ export function PrivacyPage() {
           <LegalList
             items={[
               "Address: Sodeco Square, Block E, First Floor, Beirut, Lebanon",
-              "Email: info@axiomerp.com",
+              "Email: info@axiomerp.co",
               "Phone: 76 451 755",
             ]}
           />
@@ -206,10 +206,10 @@ export function PrivacyPage() {
           <p>
             To exercise these rights, contact us at{" "}
             <a
-              href="mailto:info@axiomerp.com"
+              href="mailto:info@axiomerp.co"
               className="text-[#0b4881] dark:text-blue-400 hover:underline"
             >
-              info@axiomerp.com
+              info@axiomerp.co
             </a>
             . We may need to verify your identity before responding. You may
             also lodge a complaint with a competent supervisory authority where
@@ -264,7 +264,7 @@ export function PrivacyPage() {
           <p>For privacy-related questions or requests, contact Axiom ERP:</p>
           <LegalList
             items={[
-              "Email: info@axiomerp.com",
+              "Email: info@axiomerp.co",
               "Phone: 76 451 755",
               "Address: Sodeco Square, Block E, First Floor, Beirut, Lebanon",
             ]}

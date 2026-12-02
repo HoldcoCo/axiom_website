@@ -27,7 +27,9 @@ export class ErrorBoundary extends Component<
       return (
         <div className="min-h-screen flex items-center justify-center p-8 bg-white">
           <div className="max-w-lg text-center">
-            <h2 className="text-xl font-bold text-red-600 mb-3">Render Error</h2>
+            <h2 className="text-xl font-bold text-red-600 mb-3">
+              Render Error
+            </h2>
             <pre className="text-left text-sm bg-red-50 text-red-800 p-4 rounded-lg overflow-auto">
               {this.state.error}
             </pre>
@@ -50,7 +52,7 @@ const organizationJsonLd: Record<string, unknown> = {
   image: `${SITE_ORIGIN}/logo.png`,
   description:
     "Empowering businesses with secure, scalable, and unified digital solutions. One platform for total operational control.",
-  email: "info@axiomerp.com",
+  email: "info@axiomerp.co",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Beirut",

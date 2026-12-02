@@ -42,17 +42,19 @@ export async function submitContactForm(
     return {
       ok: false,
       message:
-        "Unable to send your message. Please try again or email info@axiomerp.com.",
+        "Unable to send your message. Please try again or email info@axiomerp.co.",
     };
   }
 
   if (!response.ok) {
     const errorMessage =
-      typeof responseBody.message === "string" && responseBody.message.length > 0
+      typeof responseBody.message === "string" &&
+      responseBody.message.length > 0
         ? responseBody.message
-        : typeof responseBody.error === "string" && responseBody.error.length > 0
+        : typeof responseBody.error === "string" &&
+            responseBody.error.length > 0
           ? responseBody.error
-          : "Unable to send your message. Please try again or email info@axiomerp.com.";
+          : "Unable to send your message. Please try again or email info@axiomerp.co.";
 
     return { ok: false, message: errorMessage };
   }
@@ -61,16 +63,18 @@ export async function submitContactForm(
     return {
       ok: false,
       message:
-        typeof responseBody.message === "string" && responseBody.message.length > 0
+        typeof responseBody.message === "string" &&
+        responseBody.message.length > 0
           ? responseBody.message
-          : "Unable to send your message. Please try again or email info@axiomerp.com.",
+          : "Unable to send your message. Please try again or email info@axiomerp.co.",
     };
   }
 
   return {
     ok: true,
     message:
-      typeof responseBody.message === "string" && responseBody.message.length > 0
+      typeof responseBody.message === "string" &&
+      responseBody.message.length > 0
         ? responseBody.message
         : "Thank you for reaching out. Our team will get back to you within one business day.",
   };

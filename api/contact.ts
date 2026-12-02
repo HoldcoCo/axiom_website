@@ -33,7 +33,7 @@ export default async function handler(
     res.status(500).json({
       ok: false,
       message:
-        "Unable to send your message. Please try again or email info@axiomerp.com.",
+        "Unable to send your message. Please try again or email info@axiomerp.co.",
       error: "Internal server error",
     });
   }
